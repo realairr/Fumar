@@ -42,7 +42,7 @@ The script fetches the branch and unpacks `assets/materials` into your checkout.
 **Cloning:** a plain `git clone` downloads every branch, the library included. To get `main` alone:
 
 ```sh
-git clone --single-branch https://github.com/c-airr/Fumar.git
+git clone --single-branch https://github.com/realairr/Fumar.git
 ```
 
 ## 2. Texture-set folders

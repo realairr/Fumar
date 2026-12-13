@@ -42,7 +42,7 @@ Skrypt pobiera branch i rozpakowuje `assets/materials` do twojego checkoutu. Nie
 **Klonowanie:** zwykły `git clone` pobiera wszystkie branche, razem z biblioteką. Żeby wziąć sam `main`:
 
 ```sh
-git clone --single-branch https://github.com/c-airr/Fumar.git
+git clone --single-branch https://github.com/realairr/Fumar.git
 ```
 
 ## 2. Foldery z teksturami
